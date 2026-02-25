@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+color-scheme: dark;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #020617;
+color: #e2e8f0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+letter-spacing: -0.02em;
+}
+
+::selection {
+background: #34d399;
+color: #022c22;
+}
+
+.glass {
+backdrop-filter: blur(10px);
+background: rgba(15, 23, 42, 0.7);
+}
+
+.section-grid {
+background-image:
+radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.18) 1px, transparent 0);
+background-size: 22px 22px;
+}
